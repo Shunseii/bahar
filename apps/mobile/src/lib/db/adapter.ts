@@ -122,6 +122,11 @@ export const connect = async (
     authToken: options.authToken,
   });
 
+  // Turso puts sort/DISTINCT/IN scratch tables in a temp file under the OS
+  // temp dir. On Android that falls back to /data/local/tmp, which apps
+  // can't write, so those queries fail with "I/O error (tempdir)".
+  await db.exec("PRAGMA temp_store = MEMORY");
+
   drizzleDb = buildDrizzleDb(() => dbInstance);
 
   return createAdapter(db);

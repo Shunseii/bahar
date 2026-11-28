@@ -240,7 +240,12 @@ export const dbPlatform: DbPlatform = {
     db = connected;
     currentDbName = dbFileName;
 
-    Sentry.logger.info("initDb: connected to local db");
+    const tempStore = await connected
+      .prepare<{ temp_store: number }>("PRAGMA temp_store")
+      .get();
+    Sentry.logger.info("initDb: connected to local db", {
+      tempStore: tempStore?.temp_store,
+    });
   },
   pull: async () => {
     await db!.pull!();
