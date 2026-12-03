@@ -263,7 +263,7 @@ msgid "7 days"
 msgstr "7 days"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/RetentionRateCard.tsx:85
-#: ../../apps/mobile/src/app/(search)/stats.tsx:329
+#: ../../apps/mobile/src/app/(search)/stats.tsx:330
 msgid "7-day average"
 msgstr "7-day average"
 
@@ -592,7 +592,7 @@ msgstr "Are you sure you want to reset this flashcard's progress? The word entry
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/edit/$wordId.tsx:574
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:370
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:429
-#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:144
+#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:147
 msgid "Autofill"
 msgstr "Autofill"
 
@@ -969,7 +969,7 @@ msgstr "Deck updated"
 #: ../../apps/web/src/components/MobileHeader.tsx:166
 #: ../../apps/web/src/components/DesktopNavigation.tsx:69
 #: ../../apps/web/src/components/DesktopNavigation.tsx:75
-#: ../../apps/mobile/src/app/(search)/_layout.tsx:300
+#: ../../apps/mobile/src/app/(search)/_layout.tsx:312
 #: ../../apps/mobile/src/app/(search)/decks/index.tsx:33
 #: ../../apps/mobile/src/app/(search)/decks/index.tsx:138
 #: ../../apps/mobile/src/app/(search)/decks/create.tsx:250
@@ -987,7 +987,7 @@ msgstr "Default"
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:154
 #: ../../apps/web/src/components/features/dictionary/add/AdditionalDetailsFormSection.tsx:120
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:144
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:156
 #: ../../apps/mobile/src/components/dictionary/form/BasicDetailsSection.tsx:103
 msgid "Definition"
 msgstr "Definition"
@@ -1152,7 +1152,7 @@ msgstr "Downloading update"
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:191
 #: ../../apps/web/src/components/features/dictionary/add/IsmMorphologyCardSection.tsx:84
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:49
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:174
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:186
 #: ../../apps/mobile/src/components/dictionary/form/IsmMorphologySection.tsx:52
 msgid "Dual"
 msgstr "Dual"
@@ -1285,7 +1285,7 @@ msgstr "Example usages of the word in different contexts."
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:308
 #: ../../apps/web/src/components/features/dictionary/add/AdditionalDetailsFormSection.tsx:193
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:288
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:300
 #: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:77
 msgid "Examples"
 msgstr "Examples"
@@ -1564,7 +1564,7 @@ msgid "For security, account deletion requires a recent sign-in."
 msgstr "For security, account deletion requires a recent sign-in."
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:276
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:259
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:271
 #: ../../apps/mobile/src/components/dictionary/form/VerbMorphologySection.tsx:133
 msgid "Form"
 msgstr "Form"
@@ -1581,12 +1581,12 @@ msgstr "Free"
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:217
 #: ../../apps/web/src/components/features/dictionary/add/IsmMorphologyCardSection.tsx:211
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:200
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:212
 #: ../../apps/mobile/src/components/dictionary/form/IsmMorphologySection.tsx:128
 msgid "Gender"
 msgstr "Gender"
 
-#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:160
+#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:162
 msgid "Generate"
 msgstr "Generate"
 
@@ -1603,7 +1603,7 @@ msgstr "Generating examples needs an internet connection."
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:368
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:427
 #: ../../apps/web/src/components/features/dictionary/add/AdditionalDetailsFormSection.tsx:350
-#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:144
+#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:147
 msgid "Generating..."
 msgstr "Generating..."
 
@@ -1698,7 +1698,7 @@ msgstr "Hint"
 #: ../../apps/web/src/components/MobileHeader.tsx:154
 #: ../../apps/web/src/components/DesktopNavigation.tsx:53
 #: ../../apps/web/src/components/DesktopNavigation.tsx:59
-#: ../../apps/mobile/src/app/(search)/_layout.tsx:289
+#: ../../apps/mobile/src/app/(search)/_layout.tsx:301
 #: ../../apps/mobile/src/app/(search)/(home)/add-word.tsx:63
 #: ../../apps/mobile/src/app/(search)/(home)/edit-word/[id].tsx:62
 msgid "Home"
@@ -1738,7 +1738,7 @@ msgstr "If you're experiencing sync issues or data not loading correctly, you ca
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:263
 #: ../../apps/web/src/components/features/dictionary/add/VerbMorphologyCardSection.tsx:103
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:246
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:258
 #: ../../apps/mobile/src/components/dictionary/form/VerbMorphologySection.tsx:75
 msgid "Imperative"
 msgstr "Imperative"
@@ -1780,7 +1780,8 @@ msgstr "Information such as the word's root, meaning, and examples."
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/route.lazy.tsx:234
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:56
-#: ../../apps/mobile/src/app/(search)/stats.tsx:300
+#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:23
+#: ../../apps/mobile/src/app/(search)/stats.tsx:301
 msgid "Insights"
 msgstr "Insights"
 
@@ -1886,7 +1887,7 @@ msgstr "Log in to your existing account or sign up for a new one"
 
 #: ../../apps/web/src/components/MobileHeader.tsx:203
 #: ../../apps/web/src/components/DesktopNavigation.tsx:135
-#: ../../apps/mobile/src/app/(search)/_layout.tsx:195
+#: ../../apps/mobile/src/app/(search)/_layout.tsx:196
 msgid "Logout"
 msgstr "Logout"
 
@@ -1988,8 +1989,8 @@ msgstr "Monthly — $10/mo"
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:172
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:231
 #: ../../apps/web/src/components/features/dictionary/add/MorphologyFormSection.tsx:52
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:155
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:214
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:167
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:226
 msgid "Morphology"
 msgstr "Morphology"
 
@@ -2122,7 +2123,7 @@ msgid "Nord"
 msgstr "Nord"
 
 #: ../../apps/web/src/components/SyncIndicator.tsx:52
-#: ../../apps/mobile/src/components/SyncIndicator.tsx:39
+#: ../../apps/mobile/src/components/SyncIndicator.tsx:61
 msgid "Not synced — changes saved on this device"
 msgstr "Not synced — changes saved on this device"
 
@@ -2146,13 +2147,13 @@ msgstr "now"
 msgid "Off"
 msgstr "Off"
 
-#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:172
-#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:158
+#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:174
+#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:161
 msgid "Offline"
 msgstr "Offline"
 
 #: ../../apps/web/src/components/SyncIndicator.tsx:50
-#: ../../apps/mobile/src/components/SyncIndicator.tsx:38
+#: ../../apps/mobile/src/components/SyncIndicator.tsx:60
 msgid "Offline — changes saved on this device"
 msgstr "Offline — changes saved on this device"
 
@@ -2217,7 +2218,7 @@ msgstr "Passive Participle"
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:237
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:31
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:220
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:232
 msgid "Past"
 msgstr "Past"
 
@@ -2230,7 +2231,7 @@ msgid "Past Tense"
 msgstr "Past Tense"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/RetentionRateCard.tsx:55
-#: ../../apps/mobile/src/app/(search)/stats.tsx:333
+#: ../../apps/mobile/src/app/(search)/stats.tsx:334
 msgid "Percentage of mature card reviews not rated \"Again\" over the last 7 days."
 msgstr "Percentage of mature card reviews not rated \"Again\" over the last 7 days."
 
@@ -2294,7 +2295,7 @@ msgid "Please wait before trying again."
 msgstr "Please wait before trying again."
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:204
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:187
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:199
 msgid "Plural"
 msgstr "Plural"
 
@@ -2332,7 +2333,7 @@ msgstr "Prepositions (huroof) that can be used with the verb to change its meani
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:250
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:35
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:233
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:245
 msgid "Present"
 msgstr "Present"
 
@@ -2355,7 +2356,7 @@ msgstr "Privacy Policy"
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/route.lazy.tsx:237
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:59
 #: ../../apps/web/src/components/features/settings/BillingSettingsCard.tsx:20
-#: ../../apps/mobile/src/app/(search)/stats.tsx:304
+#: ../../apps/mobile/src/app/(search)/stats.tsx:305
 #: ../../apps/mobile/src/app/(search)/settings.tsx:146
 msgid "Pro"
 msgstr "Pro"
@@ -2366,7 +2367,7 @@ msgstr "Pro"
 #: ../../apps/web/src/components/DesktopNavigation.tsx:91
 #: ../../apps/mobile/src/app/(search)/stats.tsx:32
 #: ../../apps/mobile/src/app/(search)/stats.tsx:273
-#: ../../apps/mobile/src/app/(search)/_layout.tsx:311
+#: ../../apps/mobile/src/app/(search)/_layout.tsx:323
 msgid "Progress"
 msgstr "Progress"
 
@@ -2504,7 +2505,7 @@ msgid "Restart now"
 msgstr "Restart now"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/RetentionRateCard.tsx:52
-#: ../../apps/mobile/src/app/(search)/stats.tsx:331
+#: ../../apps/mobile/src/app/(search)/stats.tsx:332
 msgid "Retention Rate"
 msgstr "Retention Rate"
 
@@ -2512,6 +2513,10 @@ msgstr "Retention Rate"
 #: ../../apps/mobile/src/components/progress/OfflinePlaceholder.tsx:26
 msgid "Retention rate, workload forecast and difficult words load once you're back online."
 msgstr "Retention rate, workload forecast and difficult words load once you're back online."
+
+#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:26
+msgid "Retention rate, workload forecast, difficult words, and more are part of Bahar Pro."
+msgstr "Retention rate, workload forecast, difficult words, and more are part of Bahar Pro."
 
 #: ../../apps/web/src/components/features/dictionary/bulk/BulkSelectionBar.tsx:125
 #: ../../apps/mobile/src/components/dictionary/bulk/BulkActionBar.tsx:128
@@ -2645,7 +2650,7 @@ msgid "Search tags..."
 msgstr "Search tags..."
 
 #: ../../apps/web/src/components/search/SearchInput.tsx:63
-#: ../../apps/mobile/src/app/(search)/_layout.tsx:135
+#: ../../apps/mobile/src/app/(search)/_layout.tsx:136
 msgid "Search..."
 msgstr "Search..."
 
@@ -2654,7 +2659,6 @@ msgid "Searching..."
 msgstr "Searching..."
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:83
-#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:22
 msgid "See your retention rate, workload forecast, difficult words, and more."
 msgstr "See your retention rate, workload forecast, difficult words, and more."
 
@@ -2712,7 +2716,7 @@ msgstr "Separate letters with spaces or commas"
 #: ../../apps/web/src/components/DesktopNavigation.tsx:123
 #: ../../apps/mobile/src/app/(search)/settings.tsx:263
 #: ../../apps/mobile/src/app/(search)/settings.tsx:605
-#: ../../apps/mobile/src/app/(search)/_layout.tsx:322
+#: ../../apps/mobile/src/app/(search)/_layout.tsx:334
 msgid "Settings"
 msgstr "Settings"
 
@@ -2755,7 +2759,7 @@ msgstr "Signing in the Bahar CLI..."
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:178
 #: ../../apps/web/src/components/features/dictionary/add/IsmMorphologyCardSection.tsx:60
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:44
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:161
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:173
 #: ../../apps/mobile/src/components/dictionary/form/IsmMorphologySection.tsx:35
 msgid "Singular"
 msgstr "Singular"
@@ -2863,7 +2867,7 @@ msgid "Switch to the Review tab if you have regular cards due."
 msgstr "Switch to the Review tab if you have regular cards due."
 
 #: ../../apps/web/src/components/SyncIndicator.tsx:39
-#: ../../apps/mobile/src/components/SyncIndicator.tsx:36
+#: ../../apps/mobile/src/components/SyncIndicator.tsx:58
 msgid "Syncing"
 msgstr "Syncing"
 
@@ -2879,7 +2883,7 @@ msgstr "System"
 #: ../../apps/web/src/components/features/decks/DeckDialogContent.tsx:250
 #: ../../apps/mobile/src/components/dictionary/DictionaryFilters.tsx:206
 #: ../../apps/mobile/src/components/dictionary/DictionaryFilters.tsx:455
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:316
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:328
 #: ../../apps/mobile/src/components/dictionary/bulk/BulkTagsSheet.tsx:264
 #: ../../apps/mobile/src/components/dictionary/bulk/BulkActionBar.tsx:121
 #: ../../apps/mobile/src/app/(search)/decks/create.tsx:169
@@ -3099,7 +3103,7 @@ msgid "This removes the entries from your dictionary along with their flashcards
 msgstr "This removes the entries from your dictionary along with their flashcards and review history. This can't be undone."
 
 #: ../../apps/mobile/src/app/(search)/stats.tsx:285
-#: ../../apps/mobile/src/app/(search)/stats.tsx:321
+#: ../../apps/mobile/src/app/(search)/stats.tsx:322
 msgid "this week"
 msgstr "this week"
 
@@ -3205,7 +3209,6 @@ msgid "Unknown error."
 msgstr "Unknown error."
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:80
-#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:19
 msgid "Unlock Insights"
 msgstr "Unlock Insights"
 
@@ -3232,7 +3235,6 @@ msgstr "Update ready"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:94
 #: ../../apps/web/src/components/features/settings/BillingSettingsCard.tsx:62
-#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:29
 msgid "Upgrade to Pro"
 msgstr "Upgrade to Pro"
 
@@ -3270,7 +3272,7 @@ msgid "Verbal noun forms (masadir) of the verb."
 msgstr "Verbal noun forms (masadir) of the verb."
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:291
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:271
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:283
 msgid "Verbal nouns"
 msgstr "Verbal nouns"
 
@@ -3336,7 +3338,7 @@ msgstr "Word Types"
 msgid "Word updated successfully"
 msgstr "Word updated successfully"
 
-#: ../../apps/mobile/src/app/(search)/stats.tsx:310
+#: ../../apps/mobile/src/app/(search)/stats.tsx:311
 msgid "words"
 msgstr "words"
 
@@ -3346,7 +3348,7 @@ msgid "Words Added"
 msgstr "Words Added"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/WordsLearnedCard.tsx:41
-#: ../../apps/mobile/src/app/(search)/stats.tsx:312
+#: ../../apps/mobile/src/app/(search)/stats.tsx:313
 msgid "Words Learned"
 msgstr "Words Learned"
 
@@ -3363,7 +3365,7 @@ msgid "Words that have any of these tags will be included in the deck."
 msgstr "Words that have any of these tags will be included in the deck."
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/WordsLearnedCard.tsx:44
-#: ../../apps/mobile/src/app/(search)/stats.tsx:314
+#: ../../apps/mobile/src/app/(search)/stats.tsx:315
 msgid "Words that have graduated from the learning phase into review."
 msgstr "Words that have graduated from the learning phase into review."
 

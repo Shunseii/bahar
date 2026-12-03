@@ -15,7 +15,7 @@ type FormData = z.infer<typeof FormSchema>;
 
 export const AutofillButton = () => {
   const colors = useThemeColors();
-  const { isProUser, isFreeUser, needsConnection } = useUserPlan();
+  const { isProUser, isFreeUser, needsConnection, isAnonymous } = useUserPlan();
   const [isLoading, setIsLoading] = useState(false);
   const { setValue: setFieldValue, watch } = useFormContext<FormData>();
 
@@ -126,6 +126,9 @@ export const AutofillButton = () => {
       setIsLoading(false);
     }
   };
+
+  // Guests can't subscribe, so a Pro-only button would only be a dead end.
+  if (isAnonymous) return null;
 
   return (
     <Pressable
