@@ -263,7 +263,7 @@ msgid "7 days"
 msgstr "٧ أيام"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/RetentionRateCard.tsx:85
-#: ../../apps/mobile/src/app/(search)/stats.tsx:329
+#: ../../apps/mobile/src/app/(search)/stats.tsx:330
 msgid "7-day average"
 msgstr "متوسط ٧ أيام"
 
@@ -592,7 +592,7 @@ msgstr "هل أنت متأكد أنك تريد إعادة تعيين تقدم ب
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/edit/$wordId.tsx:574
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:370
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:429
-#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:144
+#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:147
 msgid "Autofill"
 msgstr "تعبئة تلقائية"
 
@@ -987,7 +987,7 @@ msgstr "افتراضي"
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:154
 #: ../../apps/web/src/components/features/dictionary/add/AdditionalDetailsFormSection.tsx:120
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:144
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:156
 #: ../../apps/mobile/src/components/dictionary/form/BasicDetailsSection.tsx:103
 msgid "Definition"
 msgstr "التعريف"
@@ -1152,7 +1152,7 @@ msgstr "جارٍ تنزيل التحديث"
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:191
 #: ../../apps/web/src/components/features/dictionary/add/IsmMorphologyCardSection.tsx:84
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:49
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:174
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:186
 #: ../../apps/mobile/src/components/dictionary/form/IsmMorphologySection.tsx:52
 msgid "Dual"
 msgstr "المثنى"
@@ -1285,7 +1285,7 @@ msgstr "استخدامات مثالية للكلمة في سياقات مختل�
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:308
 #: ../../apps/web/src/components/features/dictionary/add/AdditionalDetailsFormSection.tsx:193
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:288
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:300
 #: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:77
 msgid "Examples"
 msgstr "أمثلة"
@@ -1564,7 +1564,7 @@ msgid "For security, account deletion requires a recent sign-in."
 msgstr "لأسباب أمنية، يتطلب حذف الحساب تسجيل دخول حديثاً."
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:276
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:259
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:271
 #: ../../apps/mobile/src/components/dictionary/form/VerbMorphologySection.tsx:133
 msgid "Form"
 msgstr "الوزن"
@@ -1581,12 +1581,12 @@ msgstr "مجاني"
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:217
 #: ../../apps/web/src/components/features/dictionary/add/IsmMorphologyCardSection.tsx:211
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:200
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:212
 #: ../../apps/mobile/src/components/dictionary/form/IsmMorphologySection.tsx:128
 msgid "Gender"
 msgstr "جنس"
 
-#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:160
+#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:162
 msgid "Generate"
 msgstr "إنشاء"
 
@@ -1603,7 +1603,7 @@ msgstr "توليد الأمثلة يحتاج إلى اتصال بالإنترن�
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:368
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/dictionary/add/route.lazy.tsx:427
 #: ../../apps/web/src/components/features/dictionary/add/AdditionalDetailsFormSection.tsx:350
-#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:144
+#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:147
 msgid "Generating..."
 msgstr "جارٍ التوليد..."
 
@@ -1738,7 +1738,7 @@ msgstr "إذا كنت تواجه مشاكل في المزامنة أو عدم ت
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:263
 #: ../../apps/web/src/components/features/dictionary/add/VerbMorphologyCardSection.tsx:103
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:246
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:258
 #: ../../apps/mobile/src/components/dictionary/form/VerbMorphologySection.tsx:75
 msgid "Imperative"
 msgstr "الأمر"
@@ -1780,7 +1780,8 @@ msgstr "معلومات مثلا الجذر أو المعنى أو الأمثلة
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/route.lazy.tsx:234
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:56
-#: ../../apps/mobile/src/app/(search)/stats.tsx:300
+#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:23
+#: ../../apps/mobile/src/app/(search)/stats.tsx:301
 msgid "Insights"
 msgstr "إحصائيات"
 
@@ -1988,8 +1989,8 @@ msgstr "شهري — $١٠/شهر"
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:172
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:231
 #: ../../apps/web/src/components/features/dictionary/add/MorphologyFormSection.tsx:52
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:155
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:214
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:167
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:226
 msgid "Morphology"
 msgstr "الصرف"
 
@@ -2146,8 +2147,8 @@ msgstr "الآن"
 msgid "Off"
 msgstr "إيقاف"
 
-#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:172
-#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:158
+#: ../../apps/mobile/src/components/dictionary/form/ExamplesSection.tsx:174
+#: ../../apps/mobile/src/components/dictionary/form/AutofillButton.tsx:161
 msgid "Offline"
 msgstr "غير متصل"
 
@@ -2217,7 +2218,7 @@ msgstr "اسم مفعول"
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:237
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:31
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:220
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:232
 msgid "Past"
 msgstr "الماضي"
 
@@ -2230,7 +2231,7 @@ msgid "Past Tense"
 msgstr "الماضي"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/RetentionRateCard.tsx:55
-#: ../../apps/mobile/src/app/(search)/stats.tsx:333
+#: ../../apps/mobile/src/app/(search)/stats.tsx:334
 msgid "Percentage of mature card reviews not rated \"Again\" over the last 7 days."
 msgstr "نسبة مراجعات البطاقات الناضجة التي لم يتم تقييمها بـ\"مرة أخرى\" خلال آخر ٧ أيام."
 
@@ -2294,7 +2295,7 @@ msgid "Please wait before trying again."
 msgstr "يرجى الانتظار قبل المحاولة مرة أخرى."
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:204
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:187
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:199
 msgid "Plural"
 msgstr "الجمع"
 
@@ -2332,7 +2333,7 @@ msgstr "الحروف التي يمكن استخدامها مع الفعل لتغ
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:250
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:35
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:233
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:245
 msgid "Present"
 msgstr "المضارع"
 
@@ -2351,7 +2352,7 @@ msgstr "اضغط رجوع مرة أخرى للخروج"
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/route.lazy.tsx:237
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:59
 #: ../../apps/web/src/components/features/settings/BillingSettingsCard.tsx:20
-#: ../../apps/mobile/src/app/(search)/stats.tsx:304
+#: ../../apps/mobile/src/app/(search)/stats.tsx:305
 #: ../../apps/mobile/src/app/(search)/settings.tsx:146
 msgid "Pro"
 msgstr "برو"
@@ -2500,7 +2501,7 @@ msgid "Restart now"
 msgstr "أعد التشغيل الآن"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/RetentionRateCard.tsx:52
-#: ../../apps/mobile/src/app/(search)/stats.tsx:331
+#: ../../apps/mobile/src/app/(search)/stats.tsx:332
 msgid "Retention Rate"
 msgstr "معدل الاحتفاظ"
 
@@ -2508,6 +2509,10 @@ msgstr "معدل الاحتفاظ"
 #: ../../apps/mobile/src/components/progress/OfflinePlaceholder.tsx:26
 msgid "Retention rate, workload forecast and difficult words load once you're back online."
 msgstr "يظهر معدل الاحتفاظ وتوقعات المراجعة والكلمات الصعبة عند عودتك إلى الاتصال."
+
+#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:26
+msgid "Retention rate, workload forecast, difficult words, and more are part of Bahar Pro."
+msgstr "معدل الاحتفاظ وتوقعات المراجعة والكلمات الصعبة وغيرها جزء من بحر برو."
 
 #: ../../apps/web/src/components/features/dictionary/bulk/BulkSelectionBar.tsx:125
 #: ../../apps/mobile/src/components/dictionary/bulk/BulkActionBar.tsx:128
@@ -2650,7 +2655,6 @@ msgid "Searching..."
 msgstr "يبحث..."
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:83
-#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:22
 msgid "See your retention rate, workload forecast, difficult words, and more."
 msgstr "شاهد معدل الاحتفاظ، توقعات المراجعة، الكلمات الصعبة، والمزيد."
 
@@ -2751,7 +2755,7 @@ msgstr "جارٍ تسجيل الدخول إلى واجهة بهار الطرفي
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:178
 #: ../../apps/web/src/components/features/dictionary/add/IsmMorphologyCardSection.tsx:60
 #: ../../apps/mobile/src/components/flashcards/card/MorphologySection.tsx:44
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:161
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:173
 #: ../../apps/mobile/src/components/dictionary/form/IsmMorphologySection.tsx:35
 msgid "Singular"
 msgstr "مفرد"
@@ -2875,7 +2879,7 @@ msgstr "نظام"
 #: ../../apps/web/src/components/features/decks/DeckDialogContent.tsx:250
 #: ../../apps/mobile/src/components/dictionary/DictionaryFilters.tsx:206
 #: ../../apps/mobile/src/components/dictionary/DictionaryFilters.tsx:455
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:316
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:328
 #: ../../apps/mobile/src/components/dictionary/bulk/BulkTagsSheet.tsx:264
 #: ../../apps/mobile/src/components/dictionary/bulk/BulkActionBar.tsx:121
 #: ../../apps/mobile/src/app/(search)/decks/create.tsx:169
@@ -3095,7 +3099,7 @@ msgid "This removes the entries from your dictionary along with their flashcards
 msgstr "يؤدي هذا إلى إزالة الإدخالات من معجمك مع بطاقاتها وسجل مراجعتها. لا يمكن التراجع عن هذا الإجراء."
 
 #: ../../apps/mobile/src/app/(search)/stats.tsx:285
-#: ../../apps/mobile/src/app/(search)/stats.tsx:321
+#: ../../apps/mobile/src/app/(search)/stats.tsx:322
 msgid "this week"
 msgstr "هذا الأسبوع"
 
@@ -3201,7 +3205,6 @@ msgid "Unknown error."
 msgstr "خطأ غير معروف."
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:80
-#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:19
 msgid "Unlock Insights"
 msgstr "فتح الإحصائيات"
 
@@ -3228,7 +3231,6 @@ msgstr "التحديث جاهز"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:94
 #: ../../apps/web/src/components/features/settings/BillingSettingsCard.tsx:62
-#: ../../apps/mobile/src/components/progress/ProPlaceholder.tsx:29
 msgid "Upgrade to Pro"
 msgstr "الترقية إلى برو"
 
@@ -3266,7 +3268,7 @@ msgid "Verbal noun forms (masadir) of the verb."
 msgstr "مصادر للفعل."
 
 #: ../../apps/web/src/components/search/InfiniteScroll.tsx:291
-#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:271
+#: ../../apps/mobile/src/components/dictionary/DictionaryEntryCard.tsx:283
 msgid "Verbal nouns"
 msgstr "المصادر"
 
@@ -3332,7 +3334,7 @@ msgstr "أنواع الكلمات"
 msgid "Word updated successfully"
 msgstr "تم تحديث الكلمة بنجاح"
 
-#: ../../apps/mobile/src/app/(search)/stats.tsx:310
+#: ../../apps/mobile/src/app/(search)/stats.tsx:311
 msgid "words"
 msgstr "كلمات"
 
@@ -3342,7 +3344,7 @@ msgid "Words Added"
 msgstr "الكلمات المضافة"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/WordsLearnedCard.tsx:41
-#: ../../apps/mobile/src/app/(search)/stats.tsx:312
+#: ../../apps/mobile/src/app/(search)/stats.tsx:313
 msgid "Words Learned"
 msgstr "الكلمات المتعلّمة"
 
@@ -3359,7 +3361,7 @@ msgid "Words that have any of these tags will be included in the deck."
 msgstr "الكلمات التي تحتوي على أي من هذه العلامات ستُدرج في المجموعة."
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/WordsLearnedCard.tsx:44
-#: ../../apps/mobile/src/app/(search)/stats.tsx:314
+#: ../../apps/mobile/src/app/(search)/stats.tsx:315
 msgid "Words that have graduated from the learning phase into review."
 msgstr "الكلمات التي انتقلت من مرحلة التعلّم إلى مرحلة المراجعة."
 

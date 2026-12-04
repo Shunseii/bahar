@@ -30,7 +30,7 @@ const STALE_TIME = 5 * 60 * 1000;
 export default function StatsScreen() {
   const { i18n } = useLingui();
   const { scrollHandler } = useCollapsibleHeader(t`Progress`);
-  const { isProUser, isFreeUser, needsConnection } = useUserPlan();
+  const { isProUser, isFreeUser, needsConnection, isAnonymous } = useUserPlan();
   const { formatNumber } = useFormatNumber();
 
   // -- Free tier queries --
@@ -291,7 +291,8 @@ export default function StatsScreen() {
         />
 
         {/* Pro-gated insights section */}
-        {isFreeUser && <ProPlaceholder />}
+        {/* Guests can't subscribe, so they don't see Pro at all. */}
+        {isFreeUser && !isAnonymous && <ProPlaceholder />}
         {needsConnection && <OfflinePlaceholder />}
         {isProUser && (
           <>

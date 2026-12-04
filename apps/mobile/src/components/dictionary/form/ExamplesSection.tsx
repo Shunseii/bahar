@@ -18,7 +18,7 @@ type FormData = z.infer<typeof FormSchema>;
 
 export const ExamplesSection = () => {
   const colors = useThemeColors();
-  const { isProUser, isFreeUser, needsConnection } = useUserPlan();
+  const { isProUser, isFreeUser, needsConnection, isAnonymous } = useUserPlan();
   const [isGenerating, setIsGenerating] = useState(false);
   const { control, getValues, watch } = useFormContext<FormData>();
 
@@ -145,36 +145,39 @@ export const ExamplesSection = () => {
           >
             <Trans>Add Example</Trans>
           </Button>
-          <Pressable
-            disabled={isGenerateDisabled}
-            onPress={handleGenerate}
-            style={{ opacity: isGenerateDisabled ? 0.5 : 1 }}
-          >
-            <View className="h-9 flex-row items-center gap-1.5 rounded-lg border border-primary/30 bg-primary/5 px-3">
-              {isGenerating ? (
-                <ActivityIndicator color={colors.primary} size="small" />
-              ) : (
-                <Sparkles color={colors.primary} size={14} />
-              )}
-              <Text className="text-primary text-sm">
-                <Trans>Generate</Trans>
-              </Text>
-              {isFreeUser && (
-                <View className="rounded bg-primary/10 px-1 py-0.5">
-                  <Text className="font-bold text-[9px] text-primary tracking-wider">
-                    PRO
-                  </Text>
-                </View>
-              )}
-              {needsConnection && (
-                <View className="rounded bg-primary/10 px-1 py-0.5">
-                  <Text className="font-bold text-[9px] text-primary uppercase tracking-wider">
-                    <Trans>Offline</Trans>
-                  </Text>
-                </View>
-              )}
-            </View>
-          </Pressable>
+          {/* Guests can't subscribe, so they don't see the Pro-only Generate. */}
+          {!isAnonymous && (
+            <Pressable
+              disabled={isGenerateDisabled}
+              onPress={handleGenerate}
+              style={{ opacity: isGenerateDisabled ? 0.5 : 1 }}
+            >
+              <View className="h-9 flex-row items-center gap-1.5 rounded-lg border border-primary/30 bg-primary/5 px-3">
+                {isGenerating ? (
+                  <ActivityIndicator color={colors.primary} size="small" />
+                ) : (
+                  <Sparkles color={colors.primary} size={14} />
+                )}
+                <Text className="text-primary text-sm">
+                  <Trans>Generate</Trans>
+                </Text>
+                {isFreeUser && (
+                  <View className="rounded bg-primary/10 px-1 py-0.5">
+                    <Text className="font-bold text-[9px] text-primary tracking-wider">
+                      PRO
+                    </Text>
+                  </View>
+                )}
+                {needsConnection && (
+                  <View className="rounded bg-primary/10 px-1 py-0.5">
+                    <Text className="font-bold text-[9px] text-primary uppercase tracking-wider">
+                      <Trans>Offline</Trans>
+                    </Text>
+                  </View>
+                )}
+              </View>
+            </Pressable>
+          )}
         </View>
       </View>
     </CollapsibleCard>

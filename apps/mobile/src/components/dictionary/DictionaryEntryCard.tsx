@@ -109,10 +109,22 @@ const ExpandedDetails: FC<ExpandedDetailsProps> = ({ id, document }) => {
   const hasRoot = document.root && document.root.length > 0;
   const hasTags = document.tags && document.tags.length > 0;
   const hasExamples = fullEntry?.examples && fullEntry.examples.length > 0;
-  const hasMorphology = fullEntry?.morphology;
+  const ismMorphology = fullEntry?.morphology?.ism;
+  const verbMorphology = fullEntry?.morphology?.verb;
 
-  const ismMorphology = hasMorphology ? fullEntry?.morphology?.ism : null;
-  const verbMorphology = hasMorphology ? fullEntry?.morphology?.verb : null;
+  const hasIsmMorphology = Boolean(
+    ismMorphology?.singular ||
+      ismMorphology?.dual ||
+      (ismMorphology?.plurals?.length ?? 0) > 0 ||
+      ismMorphology?.gender
+  );
+  const hasVerbMorphology = Boolean(
+    verbMorphology?.past_tense ||
+      verbMorphology?.present_tense ||
+      verbMorphology?.imperative ||
+      verbMorphology?.form ||
+      (verbMorphology?.masadir?.length ?? 0) > 0
+  );
 
   return (
     <Animated.View
@@ -149,7 +161,7 @@ const ExpandedDetails: FC<ExpandedDetailsProps> = ({ id, document }) => {
         </View>
       )}
 
-      {ismMorphology && (
+      {hasIsmMorphology && ismMorphology && (
         <View className="mb-3">
           <Text className="mb-2 font-medium text-muted-foreground/70 text-xs uppercase tracking-wide">
             <Trans>Morphology</Trans>
@@ -208,7 +220,7 @@ const ExpandedDetails: FC<ExpandedDetailsProps> = ({ id, document }) => {
         </View>
       )}
 
-      {verbMorphology && (
+      {hasVerbMorphology && verbMorphology && (
         <View className="mb-3">
           <Text className="mb-2 font-medium text-muted-foreground/70 text-xs uppercase tracking-wide">
             <Trans>Morphology</Trans>
