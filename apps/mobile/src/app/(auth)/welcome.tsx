@@ -6,6 +6,7 @@ import { Page } from "@/components/Page";
 import { Button } from "@/components/ui/button";
 import { authClient } from "@/utils/auth-client";
 
+const TERMS_OF_SERVICE_URL = "https://getbahar.com/terms/";
 const PRIVACY_POLICY_URL = "https://getbahar.com/privacy/";
 
 const WelcomeScreen = () => {
@@ -55,13 +56,22 @@ const WelcomeScreen = () => {
         </Button>
 
         <Text className="mt-2 text-center text-muted-foreground text-xs">
-          <Trans>By continuing, you agree to our</Trans>{" "}
-          <Text
-            className="text-foreground underline"
-            onPress={() => Linking.openURL(PRIVACY_POLICY_URL)}
-          >
-            <Trans>Privacy Policy</Trans>
-          </Text>
+          <Trans>
+            By continuing, you agree to our{" "}
+            <Text
+              className="text-foreground underline"
+              onPress={() => Linking.openURL(TERMS_OF_SERVICE_URL)}
+            >
+              Terms of Service
+            </Text>{" "}
+            and{" "}
+            <Text
+              className="text-foreground underline"
+              onPress={() => Linking.openURL(PRIVACY_POLICY_URL)}
+            >
+              Privacy Policy
+            </Text>
+          </Trans>
         </Text>
       </View>
     </Page>
