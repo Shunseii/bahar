@@ -37,10 +37,15 @@ const IosAppleButton = () => {
             return;
           }
 
-          await authClient.signIn.social({
+          const { error } = await authClient.signIn.social({
             provider: "apple",
             idToken: { token: credential.identityToken },
           });
+
+          if (error) {
+            console.error("Apple sign-in error:", error);
+            toast.error(t`Apple sign-in failed. Please try again.`);
+          }
         } catch (err) {
           if (
             err instanceof Error &&
