@@ -28,7 +28,8 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "dev.bahar.app"
+      "package": "dev.bahar.app",
+      "googleServicesFile": "./google-services.json"
     },
     "locales": {
       "en": "./languages/english.json",

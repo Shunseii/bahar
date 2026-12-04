@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "489874101999",
+    "project_id": "bahar-mobile",
+    "storage_bucket": "bahar-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489874101999:android:c94b28852a2c700e542d1a",
+        "android_client_info": {
+          "package_name": "dev.bahar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdc4wJh2uu2OArSCsmuu0NtIyxHZ8Zvg8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489874101999:android:0600754b978655d0542d1a",
+        "android_client_info": {
+          "package_name": "dev.bahar.app.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdc4wJh2uu2OArSCsmuu0NtIyxHZ8Zvg8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
