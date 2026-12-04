@@ -1,8 +1,10 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
+import { useIsFocused } from "@react-navigation/native";
 import { useRouter } from "expo-router";
 import { Info } from "lucide-react-native";
+import { useEffect } from "react";
 import { Controller, type SubmitHandler, useForm } from "react-hook-form";
 import { Text, View } from "react-native";
 import { z } from "zod";
@@ -21,6 +23,18 @@ const LinkAccountFormSchema = z.object({
 export default function LinkAccountScreen() {
   const router = useRouter();
   const { primary } = useThemeColors();
+  const { data: session } = authClient.useSession();
+  const isFocused = useIsFocused();
+  const isLinked = !!session?.user && !session.user.isAnonymous;
+
+  // Apple and GitHub sign-in finish outside this screen's handlers, so close
+  // it once the session shows the guest account has been linked. The email
+  // flow closes itself from link-code, where this screen isn't focused.
+  useEffect(() => {
+    if (isFocused && isLinked && router.canGoBack()) {
+      router.back();
+    }
+  }, [isFocused, isLinked, router]);
 
   const {
     control,
