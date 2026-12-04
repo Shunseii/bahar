@@ -648,7 +648,7 @@ msgstr "تمت إعادة جدولة المتراكمات!"
 #: ../../apps/web/src/routes/__root.tsx:22
 #: ../../apps/web/src/components/MobileHeader.tsx:140
 #: ../../apps/web/src/components/DesktopNavigation.tsx:43
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:30
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:31
 msgid "Bahar"
 msgstr "بحر"
 
@@ -674,13 +674,13 @@ msgstr "يُدفع شهريًا"
 msgid "Billing"
 msgstr "الفوترة"
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:58
-msgid "By continuing, you agree to our"
-msgstr "بالمتابعة، فإنك توافق على"
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:59
+msgid "By continuing, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>"
+msgstr "بالمتابعة، فإنك توافق على <0>شروط الخدمة</0> و<1>سياسة الخصوصية</1>"
 
 #: ../../apps/web/src/routes/_unauthorized-layout/login/route.lazy.tsx:169
-msgid "By signing in, you agree to our <0>Privacy Policy</0>"
-msgstr "بتسجيل الدخول، فإنك توافق على <0>سياسة الخصوصية</0>"
+msgid "By signing in, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>"
+msgstr "بتسجيل الدخول، فإنك توافق على <0>شروط الخدمة</0> و<1>سياسة الخصوصية</1>"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/settings/route.lazy.tsx:607
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/settings/route.lazy.tsx:691
@@ -1607,7 +1607,7 @@ msgstr "توليد الأمثلة يحتاج إلى اتصال بالإنترن�
 msgid "Generating..."
 msgstr "جارٍ التوليد..."
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:46
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:47
 msgid "Get Started"
 msgstr "ابدأ"
 
@@ -1716,7 +1716,7 @@ msgstr "طريقة تصنف الكلمة حسب نوعها أو سياقها."
 msgid "Huroof"
 msgstr "حروف"
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:54
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:55
 msgid "I already have an account"
 msgstr "لدي حساب بالفعل"
 
@@ -2348,10 +2348,6 @@ msgstr "المضارع"
 #: ../../apps/mobile/src/hooks/useBackToExit.ts:97
 msgid "Press back again to exit"
 msgstr "اضغط رجوع مرة أخرى للخروج"
-
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:63
-msgid "Privacy Policy"
-msgstr "سياسة الخصوصية"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/route.lazy.tsx:237
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:59
@@ -3447,7 +3443,7 @@ msgstr "تم حذف حسابك"
 msgid "Your account needs maintenance. We've been notified. Please try again later."
 msgstr "حسابك يحتاج إلى صيانة. تم إخطارنا. حاول مرة أخرى لاحقا من فضلك."
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:35
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:36
 msgid "Your Arabic learning companion"
 msgstr "رفيقك لتعلم اللغة العربية"
 
@@ -3501,7 +3497,7 @@ msgstr "مفتاح الواجهة البرمجية الجديد"
 msgid "Your tags"
 msgstr "علاماتك"
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:25
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:26
 msgid "بحر"
 msgstr "بحر"
 

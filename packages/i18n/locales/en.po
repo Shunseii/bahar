@@ -648,7 +648,7 @@ msgstr "Backlog rescheduled!"
 #: ../../apps/web/src/routes/__root.tsx:22
 #: ../../apps/web/src/components/MobileHeader.tsx:140
 #: ../../apps/web/src/components/DesktopNavigation.tsx:43
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:30
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:31
 msgid "Bahar"
 msgstr "Bahar"
 
@@ -674,13 +674,13 @@ msgstr "Billed monthly"
 msgid "Billing"
 msgstr "Billing"
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:58
-msgid "By continuing, you agree to our"
-msgstr "By continuing, you agree to our"
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:59
+msgid "By continuing, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>"
+msgstr "By continuing, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>"
 
 #: ../../apps/web/src/routes/_unauthorized-layout/login/route.lazy.tsx:169
-msgid "By signing in, you agree to our <0>Privacy Policy</0>"
-msgstr "By signing in, you agree to our <0>Privacy Policy</0>"
+msgid "By signing in, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>"
+msgstr "By signing in, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/settings/route.lazy.tsx:607
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/settings/route.lazy.tsx:691
@@ -1607,7 +1607,7 @@ msgstr "Generating examples needs an internet connection."
 msgid "Generating..."
 msgstr "Generating..."
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:46
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:47
 msgid "Get Started"
 msgstr "Get Started"
 
@@ -1716,7 +1716,7 @@ msgstr "How the word is categorized based on its type or context."
 msgid "Huroof"
 msgstr "Huroof"
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:54
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:55
 msgid "I already have an account"
 msgstr "I already have an account"
 
@@ -2348,10 +2348,6 @@ msgstr "Present Tense"
 #: ../../apps/mobile/src/hooks/useBackToExit.ts:97
 msgid "Press back again to exit"
 msgstr "Press back again to exit"
-
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:63
-msgid "Privacy Policy"
-msgstr "Privacy Policy"
 
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/route.lazy.tsx:237
 #: ../../apps/web/src/routes/_authorized-layout/_app-layout/progress/-components/ProPlaceholder.tsx:59
@@ -3447,7 +3443,7 @@ msgstr "Your account has been deleted"
 msgid "Your account needs maintenance. We've been notified. Please try again later."
 msgstr "Your account needs maintenance. We've been notified. Please try again later."
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:35
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:36
 msgid "Your Arabic learning companion"
 msgstr "Your Arabic learning companion"
 
@@ -3501,7 +3497,7 @@ msgstr "Your new API key"
 msgid "Your tags"
 msgstr "Your tags"
 
-#: ../../apps/mobile/src/app/(auth)/welcome.tsx:25
+#: ../../apps/mobile/src/app/(auth)/welcome.tsx:26
 msgid "بحر"
 msgstr "بحر"
 

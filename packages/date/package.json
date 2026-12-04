@@ -2,7 +2,7 @@
   "name": "@bahar/date",
   "version": "0.0.0",
   "private": true,
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "exports": {
     ".": "./src/index.ts",
     "./constants": "./src/constants.ts",

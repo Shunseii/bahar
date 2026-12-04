@@ -1,6 +1,7 @@
 {
   "name": "@bahar/cli",
   "version": "1.3.0",
+  "license": "AGPL-3.0-only",
   "private": true,
   "type": "module",
   "bin": {

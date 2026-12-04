@@ -170,6 +170,15 @@ const Login = () => {
           By signing in, you agree to our{" "}
           <a
             className="underline hover:text-foreground"
+            href="https://getbahar.com/terms"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Terms of Service
+          </a>{" "}
+          and{" "}
+          <a
+            className="underline hover:text-foreground"
             href="https://getbahar.com/privacy"
             rel="noopener noreferrer"
             target="_blank"
