@@ -2,7 +2,7 @@
   "name": "@bahar/search",
   "version": "0.0.0",
   "private": true,
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "exports": {
     "./arabic": "./src/arabic.ts",
     "./database": "./src/database.ts",

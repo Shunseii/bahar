@@ -2,6 +2,7 @@
   "name": "marketing",
   "type": "module",
   "version": "1.0.0",
+  "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

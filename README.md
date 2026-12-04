@@ -229,3 +229,11 @@ pnpm run i18n:compile
 ```
 
 After extracting, manually add translations in the `.po` files, then compile.
+
+## License
+
+Bahar is licensed under the [GNU Affero General Public License v3.0](./LICENSE). If you distribute a modified version, or run one as a network service, you must make its source code available under the same license.
+
+The Bahar name and logo are not covered by this license.
+
+Bahar doesn't accept outside pull requests. See [CONTRIBUTING.md](./CONTRIBUTING.md).
