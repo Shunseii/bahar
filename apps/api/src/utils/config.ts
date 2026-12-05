@@ -43,6 +43,7 @@ const EnvironmentVariablesSchema = z.object({
   TURSO_DB_GROUP: z.string(),
 
   BETTER_AUTH_SECRET: z.string().min(1),
+  DEMO_ACCOUNTS: z.string().optional(),
 
   SENTRY_DSN: z.string().min(1),
   SENTRY_ENV: z.enum(["production", "local"]),

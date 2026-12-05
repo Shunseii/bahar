@@ -40,6 +40,7 @@ import {
 } from "./db/schema/auth";
 import { databases } from "./db/schema/databases";
 import { revlogs } from "./db/schema/revlogs";
+import { getDemoOtp, parseDemoAccounts } from "./demo-accounts";
 import { logOtpFailure, OTP_PATHS } from "./otp-telemetry";
 import { getAllowedDomains } from "./utils";
 import { config, MOBILE_APP_BUNDLE_ID } from "./utils/config";
@@ -53,6 +54,11 @@ const APP_NAME = "Bahar";
 const OTP_LENGTH = 6;
 const OTP_EXPIRY_SECS = 60 * 5; // 5 minutes
 const SESSION_COOKIE_CACHE_EXPIRY_SECS = 60 * 5; // 5 minutes
+
+const demoAccounts = parseDemoAccounts({
+  raw: config.DEMO_ACCOUNTS,
+  otpLength: OTP_LENGTH,
+});
 
 /**
  * How long a session survives without being used. better-auth refreshes it
@@ -588,7 +594,20 @@ export const auth = betterAuth({
       otpLength: OTP_LENGTH,
       expiresIn: OTP_EXPIRY_SECS,
       disableSignUp: false,
+      generateOTP: ({ email }) => getDemoOtp({ accounts: demoAccounts, email }),
       sendVerificationOTP: async ({ email, otp }) => {
+        if (getDemoOtp({ accounts: demoAccounts, email })) {
+          logger.info(
+            {
+              event: "send_verification_email.demo_account",
+              category: LogCategory.AUTH,
+              email,
+            },
+            "Skipped verification email for demo account."
+          );
+          return;
+        }
+
         logger.info(
           {
             event: "send_verification_email.start",
